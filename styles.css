@@ -25,3 +25,31 @@
 .header-actions{display:flex;align-items:center;gap:12px}
 .theme-toggle{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:30px;padding:9px 13px;font:700 .78rem 'DM Sans';cursor:pointer}
 @media(max-width:520px){.header-actions{gap:7px}.theme-toggle{padding:8px 9px;font-size:.7rem}}
+
+/* Theme and complete brand lockup corrections */
+:root{color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
+.brand>span,.hero-logo-lockup>span,.about-logo-lockup>span{display:block;color:var(--ink);font:800 1.45rem/1.05 Manrope,sans-serif;letter-spacing:-.06em}
+.brand small,.hero-logo-lockup small,.about-logo-lockup small{display:block;color:var(--muted);font:700 .55rem/1.4 'DM Sans',sans-serif;letter-spacing:.16em;margin-top:5px}
+.hero-logo-lockup,.about-logo-lockup{display:flex;align-items:center;justify-content:center;gap:18px;position:relative;z-index:2}
+.hero-logo-lockup img{width:190px;height:190px;object-fit:contain;filter:drop-shadow(0 0 40px #8be34c32)}
+.hero-logo-lockup>span{font-size:2.5rem}
+.hero-logo-lockup small{font-size:.72rem}
+.about-logo-lockup img{width:125px;height:125px;object-fit:contain}
+.about-logo-lockup>span{font-size:2rem}
+:root[data-theme="light"] .site-header{background:rgba(245,248,243,.96);color:var(--ink)}
+:root[data-theme="light"] .intro,:root[data-theme="light"] .text-link,:root[data-theme="light"] .proof,:root[data-theme="light"] .strip-inner,:root[data-theme="light"] .footer-links{color:var(--muted)}
+:root[data-theme="light"] .service p,:root[data-theme="light"] .statement p:last-child,:root[data-theme="light"] .about>div>p:not(.eyebrow),:root[data-theme="light"] .mission-grid p,:root[data-theme="light"] .steps p,:root[data-theme="light"] .booking-copy>p:not(.eyebrow),:root[data-theme="light"] .booking-note small,:root[data-theme="light"] .faqs details p{color:var(--muted)}
+:root[data-theme="light"] .trust-strip,:root[data-theme="light"] .process-section,:root[data-theme="light"] .faq-section{background:#eaf1e8}
+:root[data-theme="light"] .service{background:#fff;border-color:var(--line)}
+:root[data-theme="light"] .statement{background:radial-gradient(ellipse at 80% 50%,#d9ecd2 0,transparent 60%),#eaf2e8}
+:root[data-theme="light"] .about-mark{background:radial-gradient(circle,#e1f0dc,#f5f8f3 68%);border-color:var(--line)}
+:root[data-theme="light"] .steps article{background:#fff;border-color:var(--line)}
+:root[data-theme="light"] .booking-form{background:#fff;border-color:#c8d8c8}
+:root[data-theme="light"] .booking-form input,:root[data-theme="light"] .booking-form select,:root[data-theme="light"] .booking-form textarea{background:#f7faf6;color:#17251b;border-color:#c8d8c8}
+:root[data-theme="light"] .booking-form select option{background:#fff;color:#17251b}
+:root[data-theme="light"] .final-cta{background:radial-gradient(ellipse at center,#d8ebd1,#edf5ea 68%)}
+:root[data-theme="light"] .footer{background:#eaf1e8}
+:root[data-theme="light"] .brand>span,:root[data-theme="light"] .hero-logo-lockup>span,:root[data-theme="light"] .about-logo-lockup>span{color:#17251b}
+@media(max-width:800px){.hero-logo-lockup{flex-direction:column;gap:4px}.hero-logo-lockup img{width:170px;height:170px}.hero-logo-lockup>span{font-size:2rem}.about-logo-lockup{gap:12px}.about-logo-lockup img{width:100px;height:100px}}
+@media(max-width:520px){.brand>span{font-size:1.15rem}.brand small{font-size:.48rem}.hero-logo-lockup img{width:145px;height:145px}.hero-logo-lockup>span{font-size:1.8rem}.about-logo-lockup img{width:85px;height:85px}.about-logo-lockup>span{font-size:1.65rem}}
