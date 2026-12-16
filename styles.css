@@ -53,3 +53,43 @@
 :root[data-theme="light"] .brand>span,:root[data-theme="light"] .hero-logo-lockup>span,:root[data-theme="light"] .about-logo-lockup>span{color:#17251b}
 @media(max-width:800px){.hero-logo-lockup{flex-direction:column;gap:4px}.hero-logo-lockup img{width:170px;height:170px}.hero-logo-lockup>span{font-size:2rem}.about-logo-lockup{gap:12px}.about-logo-lockup img{width:100px;height:100px}}
 @media(max-width:520px){.brand>span{font-size:1.15rem}.brand small{font-size:.48rem}.hero-logo-lockup img{width:145px;height:145px}.hero-logo-lockup>span{font-size:1.8rem}.about-logo-lockup img{width:85px;height:85px}.about-logo-lockup>span{font-size:1.65rem}}
+
+/* Calendly-inspired PerlaTech booking experience */
+.booking{grid-template-columns:.72fr 1.28fr;gap:52px;align-items:start}
+.booking-intro>p:not(.eyebrow){color:var(--muted);max-width:430px}
+.booking-host{display:flex;align-items:center;gap:13px;margin:32px 0 24px}
+.host-avatar{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#8be34c,#367b38);color:#102016;font:800 1.35rem Manrope}
+.booking-host b,.booking-host small{display:block}.booking-host small{font-size:.8rem;color:var(--muted);margin-top:3px}
+.booking-facts{display:grid;gap:13px;color:var(--muted);font-size:.9rem}.booking-facts span{display:flex;gap:10px;align-items:center}.booking-facts b{color:var(--ink);font-weight:600}
+.scheduler{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 22px 65px #0002}
+.scheduler-top{padding:25px 28px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.scheduler-top .eyebrow{margin-bottom:8px}.scheduler-top h3{margin:0;font-size:1.35rem}
+.scheduler-duration{border:1px solid var(--line);padding:7px 12px;border-radius:30px;font-size:.8rem;color:var(--muted)}
+.calendar-panel{padding:20px 28px 18px}
+.calendar-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}
+.calendar-heading strong{font:750 1rem Manrope;text-transform:capitalize}
+.calendar-heading button{width:35px;height:35px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:1.5rem;cursor:pointer}
+.calendar-heading button:disabled{opacity:.25;cursor:not-allowed}
+.calendar-weekdays,.calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;text-align:center}
+.calendar-weekdays{margin-bottom:8px;color:var(--muted);font-size:.76rem;font-weight:700}
+.calendar-days button,.calendar-days span{aspect-ratio:1;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:var(--ink);font:600 .87rem 'DM Sans';}
+.calendar-days button{cursor:pointer}.calendar-days button.available{border:1px solid #80bd67;color:var(--ink)}.calendar-days button.available:hover{background:#8be34c22}.calendar-days button.selected{background:var(--lime);color:#102016;border-color:var(--lime);font-weight:800}.calendar-days button:disabled{color:var(--muted);opacity:.28;cursor:not-allowed}
+.calendar-hint{font-size:.76rem;color:var(--muted);margin:15px 0 0}
+.slots-panel{padding:0 28px 22px;border-top:1px solid var(--line)}
+.slots-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:20px 0 13px}.slots-heading b{font-size:.9rem}.slots-heading small{color:var(--muted);font-size:.72rem}
+.time-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.time-slot{border:1px solid #7ebd67;background:transparent;color:var(--ink);padding:10px 8px;border-radius:9px;font:700 .84rem 'DM Sans';cursor:pointer}
+.time-slot:hover,.time-slot.selected{background:var(--lime);color:#102016;border-color:var(--lime)}
+.booking-details{padding:22px 28px 27px;border-top:1px solid var(--line)}
+.booking-details h3{margin:0 0 14px}.booking-details label{display:block;font-size:.8rem;font-weight:700;margin:13px 0 6px}
+.booking-details input,.booking-details select,.booking-details textarea{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:11px 12px;font:inherit;font-size:.88rem}
+.booking-details input:focus,.booking-details select:focus,.booking-details textarea:focus{outline:2px solid var(--lime);border-color:transparent}
+.selected-summary{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:19px;font-size:.86rem;font-weight:700}
+.form-privacy{font-size:.72rem;color:var(--muted);text-align:center;margin:12px 0 0}
+:root[data-theme="light"] .scheduler{background:#fff;border-color:#d2dfd1;box-shadow:0 22px 65px #1c382012}
+:root[data-theme="light"] .calendar-days button{color:#17251b}
+:root[data-theme="light"] .calendar-days button:disabled{color:#89978c}
+:root[data-theme="light"] .booking-details input,:root[data-theme="light"] .booking-details select,:root[data-theme="light"] .booking-details textarea{background:#f7faf6;color:#17251b;border-color:#c8d8c8}
+:root[data-theme="light"] .selected-summary{background:#edf5ea}
+@media(max-width:800px){.booking{grid-template-columns:1fr;gap:30px}.booking-intro{max-width:650px}.booking-host{margin:22px 0}.booking-facts{grid-template-columns:repeat(3,1fr);gap:8px;font-size:.76rem}}
+@media(max-width:520px){.scheduler-top{padding:20px}.calendar-panel{padding:18px 17px}.calendar-weekdays,.calendar-days{gap:4px}.calendar-days button,.calendar-days span{font-size:.8rem}.slots-panel{padding:0 17px 18px}.time-slots{grid-template-columns:repeat(2,minmax(0,1fr))}.booking-details{padding:19px 17px 22px}.slots-heading{align-items:flex-start;flex-direction:column;gap:4px}.booking-facts{grid-template-columns:1fr}}
